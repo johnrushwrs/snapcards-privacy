@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SnapCards Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --border: #e2e8f0;
+      --ink: #0f172a;
+      --muted: #475569;
+      --accent: #4c3ee8;
+      --badge-bg: #eef2ff;
+      --badge-ink: #3730a3;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1024;
+        --surface: #181a36;
+        --border: #2c2f5c;
+        --ink: #f1f5f9;
+        --muted: #cbd5e1;
+        --accent: #818cf8;
+        --badge-bg: #252857;
+        --badge-ink: #c7d2fe;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 32px 24px;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+    }
+
+    @media (min-width: 600px) {
+      main {
+        padding: 40px 44px;
+      }
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: var(--badge-bg);
+      color: var(--badge-ink);
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: 1.9rem;
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+    }
+
+    .meta {
+      margin: 0 0 24px;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .summary-box {
+      background: var(--badge-bg);
+      border-left: 4px solid var(--accent);
+      border-radius: 10px;
+      padding: 16px 18px;
+      margin: 0 0 28px;
+    }
+
+    .summary-box p {
+      margin: 0 0 8px;
+      font-weight: 600;
+    }
+
+    .summary-box ul {
+      margin: 0;
+      padding-left: 20px;
+    }
+
+    h2 {
+      margin: 28px 0 10px;
+      font-size: 1.2rem;
+      color: var(--ink);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+    }
+
+    p {
+      margin: 0 0 12px;
+      color: var(--ink);
+    }
+
+    ul {
+      margin: 0 0 14px;
+      padding-left: 22px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.85rem;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="badge">100% Offline-First</span>
+    <h1>SnapCards Privacy Policy</h1>
+    <p class="meta">
+      <strong>Effective Date:</strong> December 27, 2026 &middot;
+      <strong>Package:</strong> <code>com.johnrongrong.snapcards</code>
+    </p>
+
+    <div class="summary-box">
+      <p>Your learning stays on your device.</p>
+      <ul>
+        <li>No account, sign-up, or login required.</li>
+        <li>No personal data collected, sold, or shared.</li>
+        <li>No third-party analytics, tracking, or advertising SDKs.</li>
+        <li>All flashcards, decks, and progress are stored locally on your device.</li>
+      </ul>
+    </div>
+
+    <h2>1. Information We Do Not Collect</h2>
+    <p>
+      SnapCards does <strong>not</strong> collect, transmit, store on external servers, sell, or share any personal information or usage data, including:
+    </p>
+    <ul>
+      <li>Names, email addresses, phone numbers, or account credentials</li>
+      <li>Device identifiers, advertising IDs, or IP addresses</li>
+      <li>Location data</li>
+      <li>Third-party analytics, telemetry, behavioral tracking, or crash reports</li>
+    </ul>
+
+    <h2>2. Local On-Device Storage</h2>
+    <p>
+      All data you create or generate in SnapCards is stored exclusively on your device in a local SQLite database:
+    </p>
+    <ul>
+      <li>Flashcard decks, cards, explanations, and spaced-repetition review schedules</li>
+      <li>Companion progress (level, EXP, health, streaks, wardrobe items, and Star Points)</li>
+      <li>Daily quest progress and study statistics</li>
+      <li>App preferences (theme bundle, dark mode, animated backgrounds, and reminder settings)</li>
+    </ul>
+    <p>
+      Because this data never leaves your device, we cannot view, access, or recover it on your behalf.
+    </p>
+
+    <h2>3. Optional Local Notifications</h2>
+    <p>
+      SnapCards provides optional <strong>Daily Companion Reminders</strong> to help you maintain your study streak.
+    </p>
+    <ul>
+      <li>Reminders are off by default and are only enabled if you explicitly opt in and grant notification permission on your device.</li>
+      <li>Notifications are scheduled locally on your device by the operating system. SnapCards does not use remote push notification servers or collect push tokens.</li>
+      <li>You can adjust the reminder time or turn reminders off at any time in <strong>Settings &rarr; Smart Reminders</strong> or in your device's notification settings.</li>
+    </ul>
+
+    <h2>4. Data Control and Deletion</h2>
+    <p>You have complete control over your local data at all times:</p>
+    <ul>
+      <li><strong>Delete individual items:</strong> Delete individual flashcards or decks directly within the app.</li>
+      <li><strong>Reset all data:</strong> Permanently erase all decks, cards, companion progress, wallet items, and preferences via <strong>Settings &rarr; About &amp; Data &rarr; Reset All Data</strong>.</li>
+      <li><strong>Uninstall:</strong> Uninstalling SnapCards removes the app and its local database from your device (subject to any OS-level backup settings you control).</li>
+    </ul>
+
+    <h2>5. Children's Privacy</h2>
+    <p>
+      Because SnapCards does not collect, store, or transmit any personal information from any user, it does not knowingly collect personal information from children under 13 (or the applicable age of digital consent in your jurisdiction).
+    </p>
+
+    <h2>6. Changes to This Policy</h2>
+    <p>
+      If we update this Privacy Policy in the future, we will update the Effective Date above and publish the revised policy before any new data practices take effect.
+    </p>
+
+    <h2>7. Contact Us</h2>
+    <p>
+      If you have questions or feedback about SnapCards or this Privacy Policy, please contact us at
+      <a href="mailto:support@snapcards.app">support@snapcards.app</a>.
+    </p>
+
+    <footer>
+      SnapCards &middot; Offline-First Flashcard Companion
+    </footer>
+  </main>
+</body>
+</html>
